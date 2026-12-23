@@ -46,7 +46,7 @@ controlled-chinese-skill/
 
 **一键安装**：
 ```bash
-mkdir -p ~/.claude/skills && git clone --depth 1 https://github.com/houraician/controlled-chinese-skill.git ~/.claude/skills/controlled-chinese-skill
+mkdir -p ~/.agents/skills && git clone --depth 1 https://github.com/houraician/controlled-chinese-skill.git ~/.agents/skills/controlled-chinese-skill
 ```
 
 之后直接提要求即可，例如：
