@@ -69,7 +69,7 @@ mkdir -p ~/.claude/skills && git clone --depth 1 https://github.com/houraician/c
 
 ## 致谢与灵感来源
 
-本项目在“把受控语言做成可复用 AI 指令”这一思路上的直接灵感，来自 [amaklakov-droid/controlled-language-skill](https://github.com/amaklakov-droid/controlled-language-skill)。该项目把 ASD-STE100 原则做成可安装的 Agent Skill。本项目借鉴把规则封装为可复用指令的做法，并针对中文语法习惯重新设计；它不是该项目的翻译或移植。
+本项目在“把受控语言做成可复用 AI 指令”这一思路上的直接灵感，来自 [amaklakov-droid/controlled-language-skill](https://github.com/amaklakov-droid/controlled-language-skill)。该项目把 ASD-STE100 原则做成可安装的 Agent Skill。本项目借鉴把规则封装为可复用指令的做法，并针对中文语法习惯重新设计；本项目不是[它](https://github.com/amaklakov-droid/controlled-language-skill)的翻译或移植。
 
 ## 反馈
 
